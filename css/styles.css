@@ -766,7 +766,7 @@ button {
 .modal-check:checked + .modal-check-label .check-mark {
   background-color: #404bbf;
   border-color: #404bbf;
-  fill: #fff;
+  fill: #f4f4fd;
 }
 
 .modal-check:focus + .modal-check-label .check-mark {
