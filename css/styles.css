@@ -441,13 +441,13 @@ button {
   padding-top: 100px;
 }
 
-.footer-all {
-}
-
 .footer-container {
   display: flex;
-  gap: 120px;
   align-items: baseline;
+}
+
+.footer-logo-text {
+  margin-right: 120px;
 }
 
 .footer-logo {
@@ -514,11 +514,9 @@ button {
 
 .footer-subscribe {
   align-items: center;
-  justify-content: space-between;
+  margin-left: auto;
 }
 .footer-subscribe-form {
-  display: flex;
-  gap: 24px;
 }
 .footer-subscribe-text {
   font-weight: 500;
@@ -529,6 +527,8 @@ button {
   padding-bottom: 16px;
 }
 .footer-form {
+  display: flex;
+  gap: 24px;
 }
 .footer-form-input {
   border: 1px solid #fff;
@@ -637,11 +637,10 @@ button {
 
 .modal-button-close {
   fill: #2e2f42;
-  width: 12px;
-  height: 12px;
 }
 
-.modal-close-button:hover {
+.modal-close-button:hover,
+.modal-close-button:focus {
   background-color: #404bbf;
 }
 
@@ -657,7 +656,6 @@ button {
   text-align: center;
   color: #2e2f42;
   font-family: "Roboto", sans-serif;
-  text-align: left;
   max-width: 360px;
   margin-bottom: 16px;
 }
@@ -726,13 +724,13 @@ button {
   letter-spacing: 0.04em;
   color: #8e8f99;
   padding-bottom: 24px;
+}
 
-  a {
-    line-height: 1.33333;
-    text-decoration: underline;
-    text-decoration-skip-ink: none;
-    color: #4d5ae5;
-  }
+.modal-check-link {
+  line-height: 1.33333;
+  text-decoration: underline;
+  text-decoration-skip-ink: none;
+  color: #4d5ae5;
 }
 
 .check-mark {
