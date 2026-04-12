@@ -537,7 +537,7 @@ button {
   height: 40px;
   box-shadow: 0 4px 4px 0 rgba(0, 0, 0, 0.15);
   font-size: 12px;
-  line-height: 1.5;
+  line-height: 2;
   letter-spacing: 0.04em;
 
   color: #ffffff;
@@ -602,7 +602,7 @@ button {
 }
 
 .modal {
-  position: relative;
+  position: absolute;
   top: 50%;
   left: 50%;
   transform: translate(-50%, -50%);
@@ -622,6 +622,7 @@ button {
 }
 
 .modal-field {
+  margin-bottom: 8px;
 }
 
 .modal-close-button {
@@ -706,7 +707,6 @@ button {
 
 .modal-field-wrapper {
   position: relative;
-  padding-bottom: 8px;
 }
 
 .modal-field-icon {
@@ -728,7 +728,7 @@ button {
 }
 
 .modal-field-label {
-  padding-bottom: 16px;
+  margin-bottom: 16px;
 }
 
 .modal-check-label {
@@ -737,7 +737,7 @@ button {
   line-height: 1.17;
   letter-spacing: 0.04em;
   color: #8e8f99;
-  padding-bottom: 24px;
+  margin-bottom: 24px;
 }
 
 .modal-check-link {
